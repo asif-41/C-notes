@@ -1,0 +1,16 @@
+Approach :: Binary Search, Bisection, Ternary Search, Greedy, DP, Segment tree, BFS, DFS, Geo
+
+
+
+1. use double, long double to be more precise!
+2. cannot check equality of double! check if the difference is smaller than precise where precise = 1e-8
+3. use acos for sthulo angle
+4. use atan or asin if negative angles are acceptable
+5. sqrtl for long long type, or try bisection
+6. Bisection for only increasing or only decreasing sequence
+7. Ternary search for increasing then decreasing, or decreasing then increasing ( ass shape )
+8. Go for bisection if n<40 and DP bitmask if n<40. Actually n<20 for bitmask depending on testcases, for n=30, use bisection and bitmask!
+9. binary search is for modal function!
+10. Ternary search for unimodal function! and our target is to take segment where answer is in the middle part!
+11. in double binary searches, steps are defined!
+12. for integer searches, check value and differ by 1, allowing condition lo<=hi. for double, do not differ, allowing condition hi-lo > EPS

@@ -1,0 +1,38 @@
+#include <math.h>
+
+int digit(int num)
+{
+int i,power,vaag;
+int dig=0;
+for(i=0,dig=0;;i++,dig++)
+ {
+ power=pow(10,i);
+ vaag=num/power;
+ if(vaag<1)
+  {
+  break;
+  }
+ }
+return dig;
+}
+
+int check_karpekar(int num,int digit)
+{
+int karpekar;
+long long int square;
+square=pow(num,2);
+long long int r,d;
+int pow_10;
+pow_10=pow(10,digit);
+r = square % pow_10;
+d= square / pow_10;
+if (r+d == num)
+ {
+ karpekar=1;
+ }
+else
+ {
+ karpekar=0;
+ }
+return karpekar;
+}

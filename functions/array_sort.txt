@@ -1,0 +1,97 @@
+#include <algorithm>
+using namespace std;
+
+sort(ara,ara+size);
+
+
+
+or use qsort in stdlib.h
+
+upore cmpfunc::
+
+int cmpfunc (const void * a, const void * b)
+{
+   return ( *(int*)a - *(int*)b );
+}
+
+vitore:: 
+qsort(ara, size, sizeof(int), cmpfunc);
+
+
+for 2-d array::
+
+#include <stdio.h>
+int main()
+{
+int count=0;
+int ara[n][n]={5,8,4,0,2,3,1};
+int size,i,j;
+int ans[size];
+int max[n];
+int lol=0;
+for(p=0;p<n;p++)
+{
+for(i=0;i<size;i++)
+ { count=0;
+ for(j=0;j<size;j++)
+  {
+  if((ara[p][i]==ara[p][j]) && ( i<j ))
+   { count++;
+   }
+  else if((ara[p][i]>ara[p][j]))
+   {
+   count++;
+   }
+  }
+ ans[count]=ara[p][i];
+ } max[lol]=ans[size-1]; lol++
+}
+
+return 0;
+}
+
+
+
+
+
+
+
+
+
+
+for 1-d array:
+
+#include <stdio.h>
+int main()
+{
+int count=0;
+int ara[]={5,8,4,0,2,3,1};
+int size,i,j;
+size=sizeof(ara)/sizeof(int);
+int ans[size];
+printf("%d\n",size);
+int var;
+for(i=0;i<size;i++)
+ {
+ printf("%d\t",ara[i]);
+ }
+for(i=0;i<size;i++)
+ { count=0; 
+ for(j=0;j<size;j++)
+  {
+  if((ara[i]==ara[j]) && ( i<j )) /* jokhon dkhlo je miltese, tokhon ek baray or porertay store                                      kortese, kintu er porerta jokhon consider kore, tokhon i<j                                      mile na, so as usual porertay na giya ager ta tei thake!                                      SImple! :D */  
+   { count++;
+   }
+  else if((ara[i]>ara[j]))
+   {
+   count++;
+   }
+  }
+ ans[count]=ara[i];
+ } printf("\n",ara[i]);
+for(i=0;i<size;i++)
+ {
+ printf("%d,",ans[i]);
+ }
+return 0;
+}

@@ -1,0 +1,25 @@
+int least(int ara[],int dig)
+{
+int count=0;
+int size=dig,i,j;
+int ans[size];
+int var;
+for(i=0;i<size;i++)
+ { count=0;
+ for(j=0;j<size;j++)
+  {
+  if((ara[i]==ara[j]) && ( i<j )) /
+   { count++;
+   }
+  else if((ara[i]>ara[j]))
+   {
+   count++;
+   }
+  }
+ ans[count]=ara[i];
+ } 
+ 
+int lst;
+lst=ans[0];
+return lst;
+}

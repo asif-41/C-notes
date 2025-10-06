@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main()
+{
+int ara[]={1,2,3,4,5};
+int i,size;
+size = sizeof(ara)/sizeof(int);
+printf("%d",size);
+return 0;
+}
+
+
+
+for char or string, use condition for '\0'......

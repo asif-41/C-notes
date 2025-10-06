@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <math.h>
+#include <string.h>
+
+int main()
+{
+int n,n2,ans=0;
+for(;scanf("%d",&n) != EOF;)
+ {
+ printf("%d\n",n);
+ }
+return 0;
+}

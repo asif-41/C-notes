@@ -1,0 +1,16 @@
+int str_plus(char ara1[], char ara2[], int len1, int len2)
+{
+/*only if two array!*/
+int i,j;
+char copi[len1+len2+2];
+for(i=0,j=0;i<len1,j<len1;i++,j++)
+ {
+ copi[j]=ara1[i];
+ }
+for(i=0;i<len2;i++,j++)
+ {
+ copi[j]=ara2[i];
+ }
+copi[j]='\0';
+printf("%s",copi);
+}

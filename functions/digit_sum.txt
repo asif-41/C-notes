@@ -1,0 +1,18 @@
+int digit_sum(int num)
+{
+int sum=0,po,d;
+
+
+k=log10(a);
+l=ceil(k);
+if(l==k) l++;
+dig=l;
+
+for(i=1;i<=l;i++)
+     {
+     po=pow(10,i);
+     d=(a%po)/(po/10);
+     sum=sum+d;
+      } 
+return sum;
+}

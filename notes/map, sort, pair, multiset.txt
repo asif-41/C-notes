@@ -1,0 +1,83 @@
+//map
+
+#include <map>
+using namespace std;
+
+map<somethin,something> ara_name;
+var.insert(make_pair(2,1));
+same for char
+string:: map <string,int> var;
+include <string> up there!! and print ara["string"];
+
+k(iterator)=mymap.find(key);
+printing::
+printf("%c %d\n",k->first,k->second);
+
+mymap.empty();
+mymap.size();
+mymap.erase(key);
+mymap.erase(starting iterator, ending iterator);
+mymap.clear();
+mymap.count(); checks if an element exists
+mymap.swap(map); swaps map into mymap
+
+//sort
+
+#include <algorithm>
+using namespace std;
+
+	sort(ara+start,ara+end);
+reverse(ara+start,ara+end);
+reverse without sorting
+partial_sort(ara+2,ara+6,ara+8); ara er 2-7 pos er gula sort hbe, er modhdhe 2,3,4,5 increasing, 6,7 decreasing 
+increasing part decreasing er shoman baa beshi hobe!! 
+
+//pair
+
+#include <utility>
+#include <algorithm>
+using namespace std;
+
+make_pair(a,b);
+
+map <pair<int,int>,int> var;
+var.insert(make_pair(  make_pair(int,int)  ,int));
+var[make_pair(int,int)]=int;
+
+pair<string,int> foo("pizza",35);
+printf("%s",foo.frst.c_str());
+
+pair swap
+  std::pair<int,char> foo (10,'a');
+  std::pair<int,char> bar (90,'z');
+
+  foo.swap(bar);
+  swap(foo,bar); foo will get bar, bar will get foo
+
+value
+  foo.first=35;
+  printf("%d %c\n",foo.first,foo.second);
+
+
+//multiset
+
+multiset<int> my;  multiset<int>::iterator a,b,c,d;
+
+for(k=my.begin();k!=my.end();k++)        printf("%d ",*k);
+
+copy from an array
+multiset<int> my (ara+start,ara+end);
+
+	my.insert(value);
+my.erase(value); my.erase(it); where it=my.find(value);
+	my.erase(starting,ending) before ending will be erased
+a=my.find(value);
+	my.begin();
+my.end();
+	int p=my.empty(); p==1 means empty
+int p=my.size();
+	my.clear();
+int p=my.count(value);
+	my.swap(another multiset);
+
+   		

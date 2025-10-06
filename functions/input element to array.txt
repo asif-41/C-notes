@@ -1,0 +1,16 @@
+int inp_ara(int tot, int ara[],int pos, int value)
+{
+/*POSITION STARTING FROM 1*/
+int i,x,lol;
+for(x=tot-1;x>=pos-1;x--)
+ {
+ ara[x+1]=ara[x];
+ }
+lol=value;
+ara[pos-1]=lol;
+printf("resultant array::  ");
+for(i=0;i<=tot;i++)
+ {
+ printf("%d\t",ara[i]);
+ }
+}

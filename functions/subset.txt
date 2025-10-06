@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main()
+{
+int n,t; scanf("%d",&n);
+
+int i,j,k,p,num[n];
+for(i=0;i<n;i++) scanf("%d",&num[i]);
+
+t=1<<n;
+int ara[t][n],cnt[t];
+for(i=1;i<t;i++)
+    {
+    cnt[i]=0;
+    k=i;
+    for(j=1;j<=n;j++)
+        {
+        p=k & 1; k=k>>1;
+        if(p==1) { ara[i][cnt[i]]=num[j-1]; cnt[i]++; }
+        }
+    }
+for(i=1;i<t;i++)
+    {
+    for(j=0;j<cnt[i];j++) printf("%d ",ara[i][j]);
+    printf("\n");
+    }
+return 0;
+}

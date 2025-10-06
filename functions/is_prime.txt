@@ -1,0 +1,50 @@
+int i,j,cnt=1,n,limit,prime[3000000];
+scanf("%lld",&n);
+limit=sqrt(n)+1;
+
+map <long long int, int> mark;
+
+for(i=4;i<=limit;i=i+2) mark[i]=1;          prime[0]=2;
+
+for(i=3;i<=n;i++)
+	{
+	if(!mark[i])
+		{
+		prime[cnt]=i; printf("%d ",i);
+		cnt++;
+		
+		if(i<=limit) for(j=i*i;j<=n;j=j+ 2*i) mark[j]=1;
+		}
+	}
+
+int is_prime(int num)
+{
+int root,i,prime=1;
+root=sqrt(num);
+if(num==2)
+ {
+ prime=1;
+ }
+else if( num % 2 == 0 )
+ {
+ prime=0;
+ }
+else
+ {
+ if( root % 2 == 0 )
+  {
+  root = root + 1;
+  }
+ else if( root % 2 == 1 )
+  {
+  }
+ for(i=root;i>1;i=i-2)
+  {
+  if( num % i == 0 )
+   {
+   prime=0; break;
+   }
+  }
+ }
+return prime;
+}

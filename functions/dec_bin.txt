@@ -1,0 +1,18 @@
+#include <math.h>
+int dec_bin(int a)
+{ int ara[1000],i,vaag,j;
+for(i=0;;i++)
+ { int vaag; vaag=a/2;
+ ara[i]=(a % 2);
+ if(vaag == 0)
+  {
+  break;
+  }
+ a=vaag;
+ } int ans=0;
+for(j=0;j<=i;j++)
+ { int power;
+ power=pow(10,j);
+ ans=ans+(power*ara[j]);
+ } printf("\n"); return ans;
+}

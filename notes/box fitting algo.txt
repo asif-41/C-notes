@@ -1,0 +1,3 @@
+minimum dimension of A < minimum dimension of B &&
+median dimension of A < median dimension of B  &&
+maximum dimension of A < maximum dimension of B 

@@ -1,0 +1,48 @@
+double sum_average(int num)
+{
+ double i,ans,c,x,z;
+ char e,a;
+ for(x=0,i=1;i<=num;i++)
+ {
+ printf("number %0.0lf== ",i);
+ scanf("%lf",&c);
+ x=x+c;
+ }
+printf("do you want average? ");
+scanf("%s",&e);
+if(e=='y')
+ {
+ printf("summasion:: %0.3lf\n",x);
+ ans=x/num;
+ printf("average %0.3lf",ans);
+ }
+else if(e=='n')
+ {
+ printf("summasion :: %0.3lf\n",x);
+ }
+else
+ {
+ printf("invalid input! input again:: \n");
+ for(z=0;;z++)
+  {
+   scanf("%s",&e);
+   if(e=='y')
+   {
+   printf("summasion:: %0.3lf\n",x);
+   ans=x/num;
+   printf("average %0.3lf",ans);
+   break;
+   }
+   else if(e=='n')
+   {
+   printf("summasion :: %0.3lf\n",x);
+   break;
+   }
+   else
+    {
+    printf("invalid input!");
+    continue;
+    }
+  }
+ }
+}

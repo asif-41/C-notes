@@ -1,0 +1,117 @@
+for int input::
+
+int digit(int num)
+{
+int i,power,vaag;
+int dig=0;
+for(i=0,dig=0;;i++,dig++)
+ {
+ power=pow(10,i);
+ vaag=num/power;
+ if(vaag<1)
+  {
+  break;
+  }
+ }
+return dig;
+}
+int bin_dec(int num)
+{
+int len=digit(num);
+int z,x=0,ans=0;
+int power,vaag,var;
+for(x=len-1;x>=0;x--)
+ {
+ power=pow(10,x);
+ vaag=num/power;
+ ans=ans+(vaag * pow(2,x));
+ var=vaag*power;
+ num=num-var;
+ }
+return ans;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+easy::
+int bin_dec(char bin[])
+{
+int rev[100],z,x=0,ans=0;
+int len=strlen(bin);
+for(x=0,z=len-1;x<len,z>=0;x++,z--)
+ {
+ rev[x]=bin[z];
+ }
+for(x=0;x<len;x++)
+ {
+ if(rev[x]=='0')
+  {
+  continue;
+  }
+ else if(rev[x]=='1')
+  {
+  ans=ans+pow(2,x);
+  }
+ }
+return ans;
+}
+
+hard::
+
+int bin_dec(int len,char bin[])
+{
+int dec=1,l;
+double x=0.5;
+for(l=0;l<len;l++)
+{
+if(bin[l]%2!=0 && l==0)
+ {
+ dec=0+x*2;
+ x=dec;
+ }
+else if(bin[l]%2!=0 && l!=0)
+ {
+ dec=1+x*2;
+ x=dec;
+ }
+else if(bin[l]%2==0)
+ {
+ dec=0+x*2;
+ x=dec;
+ }
+}
+return x;
+}
+
+another::
+int dec_bin(int num)
+{ int i,p,a,ara[100];
+int sum=0,var,len,q;
+for(i=0;;i++)
+ {
+ p=num/2;
+ a= num % 2;
+ num=p;
+ ara[i]=a;
+ if(p<=0)
+  { len=i;
+  break;
+  }
+ }
+for(i=0;len>=0;i++,len--)
+ {
+ q=pow(10,i);
+ var=ara[i]*q;
+ sum=sum+var;
+ }
+return sum;
+}

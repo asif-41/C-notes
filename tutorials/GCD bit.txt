@@ -1,0 +1,10 @@
+if(x==0) return u;
+else if(y==0) return x;
+
+if(x & 1 == 0)
+	{
+	if(y & 1 == 0) return 2*gcd(x>>1 , y>>1);
+	else return gcd(x>>1 , y);
+	}
+else if(y & 1 == 0) return gcd(x , y>>1);
+else return gcd((x-y)>>1 , y);

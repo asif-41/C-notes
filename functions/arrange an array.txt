@@ -1,0 +1,42 @@
+int ar_asc(int tot, int ara[])
+{
+int i,x,var;
+for(i=0;i<tot;i++)
+ {
+ for(x=i+1;x<tot;x++)
+  {
+  if(ara[i]>ara[x])
+   {
+   var=ara[i];
+   ara[i]=ara[x];
+   ara[x]=var;
+   }
+  }
+ }
+printf("number in ascending order:: \n");
+for(i=0;i<tot;i++)
+ {
+ printf("%d\t",ara[i]);
+ }
+}
+int ar_des(int tot, int ara[])
+{
+int i,x,var;
+for(i=0;i<tot;i++)
+ {
+ for(x=i+1;x<tot;x++)
+  {
+  if(ara[i]<ara[x])
+   {
+   var=ara[i];
+   ara[i]=ara[x];
+   ara[x]=var;
+   }
+  }
+ }
+printf("number in d order:: \n");
+for(i=0;i<tot;i++)
+ {
+ printf("%d\t",ara[i]);
+ }
+}

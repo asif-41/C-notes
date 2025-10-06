@@ -1,0 +1,49 @@
+/*put an array in the main function!*/
+int binary(int a[],int high, int key)
+{
+int low=0,x,mid;
+ for(x=0;x<1;x--)
+ {
+ mid=(high+low)/2;
+ if(key==a[low])
+  {
+  printf("found! key:: %d== ara:: %d(starting from 1)\n",key,low+1);
+  break;
+  }
+ else if(key==a[high])
+  {
+  printf("found! key:: %d== ara:: %d(starting from 1)\n",key,high+1);
+  break;
+  }
+ else if(key==a[mid])
+  {
+  printf("found! key:: %d== ara:: %d(starting from 1)\n",key,mid+1);
+  break;
+  }
+ else if(key<a[low])
+  {
+  printf("not found! :P");
+  break;
+  }
+ else if(key>a[high])
+  {
+  printf("not found! :P");
+  break;
+  }
+ else if(low>=high)
+  {
+  printf("not found! :P");
+  break;
+  }
+ else if(key<a[mid])
+  {
+  high=mid-1;
+  continue;
+  }
+ else if(key>a[mid])
+  {
+  low=mid+1;
+  continue;
+  }
+ }
+}

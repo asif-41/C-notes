@@ -1,0 +1,23 @@
+int up_low(char ara[])
+{
+int i,length=0;
+for(i=0;ara[i]!='\0';i++)
+ {
+ length++;
+ }
+ara[length]='\0';
+for(i=0;i<=length;i++)
+ {
+ if(ara[i]>='A' && ara[i]<='Z')
+  {
+  ara[i]='a'+(ara[i]-'A');
+  continue;
+  }
+ else if(ara[i]>='a' && ara[i]<='z')
+  {
+  ara[i]='A'+(ara[i]-'a');
+  continue;
+  }
+ }
+return ara;
+}

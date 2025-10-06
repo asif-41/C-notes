@@ -1,0 +1,48 @@
+double power(double n1, double n2)
+{
+double var,n4,x;
+double var1,d1,d2,d3,d4,x1,y1,ans;
+d1=n1;
+d2=n2;
+ if(d2<0)
+ {
+  if(d2==-1)
+  {
+  y1=1;
+  ans=y1/d1;
+  }
+  else if(d2<=-2)
+  {
+  var1=d1;
+  for(x1=-2;x1>=d2;x1--)
+   {
+   d4=d1*var1;
+   d1=d4;
+   }
+   y1=1;
+   ans=y1/d4;
+  }
+ }
+ else if(n2==0)
+ {
+ ans=1;
+ }
+ else if(n2>0)
+ {
+  if(n2==1)
+  {
+  ans=n1;
+  }
+  else
+  {
+  var=n1;
+  for(x=2;x<=n2;x++)
+   {
+   n4=n1*var;
+   n1=n4;
+   }
+   ans=n4;
+  }
+ }
+return ans;
+}

@@ -1,0 +1,50 @@
+int ar_del_t_pos(int ara[],int tot,int pos)
+{
+int i;
+/*pos starting from 1*/
+if(pos>0 && pos<=tot)
+ {
+ for(i=pos-1;i<tot;i++)
+  {
+  ara[i]=ara[i+1];
+  }
+ for(i=0;i<tot-1;i++)
+  {
+  printf("%d\t",ara[i]);
+  }
+ }
+else
+ {
+ printf("DELETION NOT POSSIBLE!");
+ }
+}
+
+
+int ar_del_t_num(int ara[],int tot,int num)
+{
+int i,pos;
+/*in ascending based arranged array*/
+if(num>=ara[0] && num<=ara[tot-1])
+  {
+ for(i=0;i<5;i++)
+  {
+  if(ara[i]==num)
+   {
+   pos=i;
+   for(i=pos;i<tot;i++)
+    {
+    ara[i]=ara[i+1];
+    }
+   for(i=0;i<tot-1;i++)
+    {
+    printf("%d\t",ara[i]);
+    }
+   continue;
+   }
+  }
+ }
+else
+ {
+ printf("DELETION NOT POSSIBLE!");
+ }
+}

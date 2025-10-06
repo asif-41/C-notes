@@ -1,0 +1,3 @@
+double d;
+int d2;
+d2=(int) d;

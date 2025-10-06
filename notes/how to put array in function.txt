@@ -1,0 +1,5 @@
+like this::
+int lol(int ara[],low,high)
+when you use it::
+a[]={};
+x=lol(a,0,9);

@@ -1,0 +1,2 @@
+char input[1000];
+gets(input);

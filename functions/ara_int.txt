@@ -1,0 +1,12 @@
+#include <math.h>
+int ara_int(int ara[], int i)
+{
+int j,p,in=0;
+int power;
+for(j=(i-1),p=0;j>=0,p<i;j--,p++)
+ {
+ power=pow(10,p);
+ in=in+(ara[j]*power); printf("%d,%d,%d\n",power,in,ara[j]);
+ }
+return in;
+}

@@ -1,0 +1,52 @@
+#include <stdio.h>
+#include <map>
+#include <math.h>
+using namespace std;
+
+map <int,unsigned int> ara;
+void dbg(int a) { for(int i=0;i<a;i++) printf("!");   printf("\n");   }
+void sieve(int limit);
+int chck(int i);
+
+int main()
+{
+int k;
+sieve(100);
+printf("%u\n",ara[0]);
+printf("%u\n",ara[1]);
+printf("%u\n",ara[2]);
+printf("%u\n",ara[3]);
+
+scanf("%d",&k);
+printf("%d\n",chck(k));
+return 0;
+}
+
+void sieve(int limit)
+{
+unsigned int i,a,b,c,j,p,k;     k=limit>>5;     p=sqrt(limit);
+ara[0]=1<<31;
+for(i=1;i<=k;i++) ara[i]=0;
+for(i=2;i<=p;i++)
+    {
+    c=chck(i);
+    if(c==0) continue;
+    for(j=i*i;j<=limit;j=j+i)
+        {
+        a=j>>5;     b=j&31;   c=32-b; //storage and position finding
+        if(b==0) { a--; b=1; }
+        else { b=1<<c; }
+        ara[a]=ara[a] | b;
+        }
+    }
+}
+int chck(int i)
+{
+int a,b,c,d,e;      a=i>>5; b=i & 31; c=32-b;
+if(b == 0) { a--; d=1; }
+else d=1 << c;
+
+e = ara[a] & d;
+if(e==0) return 1;
+else return 0;
+}

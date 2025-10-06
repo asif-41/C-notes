@@ -1,0 +1,18 @@
+unsigned long long ust_limit;
+unsigned long long arr_size;
+
+/* ust_limit gets value around here ... */
+
+arr_size = ((ust_limit + 1) / 2) - 1;
+unsigned long long numbs[(int)arr_size];
+
+
+
+
+
+You are most likely getting a stack overflow, since you are creating a very large array on the stack. To avoid this, allocate the memory dynamically:
+
+unsigned long long *numbs = malloc(arr_size * sizeof(unsigned long long));
+Later, when you are finished with the array, free it again:
+
+free(numbs);

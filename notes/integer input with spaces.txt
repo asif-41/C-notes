@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+int n=5*2,i;
+char ara1[10],l;
+int ara[10],var,j;
+int width[n/2];
+
+gets(ara1);
+for(i=0;i<n-1;i++)
+ {
+ var='0' - ara1[i];
+ ara[i]= var - (2*var);
+ if(ara1[i] != ' ') { width[i/2]=ara[i]; }
+ }
+for(i=0;i<n/2;i++)
+ {
+ printf("%d\n",width[i]);
+ }
+return 0;
+}

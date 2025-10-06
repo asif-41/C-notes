@@ -1,0 +1,11 @@
+int sq_chck(long long int num)
+{
+double var,sq,ans;
+
+var=sqrt(num);
+sq=ceil(var);
+
+if(sq==var) return 1;
+else return 0;
+
+}

@@ -1,0 +1,42 @@
+separating words from gets::
+
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+int k,q;
+scanf("%d",&q);
+for(k=0;k<=q;k++)
+{
+char word[300];
+gets(word);
+int i,len=strlen(word),word_count=0;
+word[len]=' ';
+len=len+1;
+for(i=0;i<len;i++)
+ {
+ if(word[i]==' ' && (word[i+1]!=' ' || len-i==1))
+  {
+  word_count++;
+  }
+ }
+char words[word_count][10];
+int strt=0,end,count=0,p,n;
+for(i=0;i<len;i++)
+ {
+ if(word[i]==' ' && word[i+1]!=' ')
+  { end=i;
+  for(p=strt,n=0;p<end,word[p]!=' ';p++,n++)
+   {
+   words[count][n]=word[p];
+   } words[count][n]='\0'; strt=i+1; count++;
+  }
+ }
+printf("%d\n",word_count);
+for(i=0;i<word_count;i++)
+ {
+ printf("%s %d\n",words[i],strlen(words[i]));
+ }
+}
+return 0;
+}

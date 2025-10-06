@@ -1,0 +1,29 @@
+#include <stdio.h>
+#include <math.h>
+int main()
+{
+int ara=1015786;
+int ans1[100],ans2[100];
+int i,j,power,mod,vaag;
+for(i=1;;i++)
+ {
+ power=pow(10,i);
+ mod = ara % power;
+ vaag=ara/power;
+ ans1[i-1]= mod / pow(10,i-1);
+ if(vaag<1)
+  {
+  break;
+  }
+ } int var;
+ var=i;
+for(j=0,i=var-1;j<var,i>=0;j++,i--)
+ {
+ ans2[j]=ans1[i];
+ }
+for(j=0;j<var;j++)
+ {
+ printf("%d\t",ans2[j]);
+ }
+return 0;
+}

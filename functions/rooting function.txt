@@ -1,0 +1,7 @@
+double root(double x, double y)
+{
+double d,ans;
+d=1/y;
+ans=pow(x,d);
+return ans;
+}

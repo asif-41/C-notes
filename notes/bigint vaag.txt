@@ -1,0 +1,24 @@
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+int p,q; scanf("%d",&p);
+for(q=0;q<p;q++)
+{
+char num[1005]; int va;
+scanf("%s %d",&num,&va);
+int i,l,mod,ne=0,v,s=0; l=strlen(num);
+for(i=0;i<l;i++)
+     {
+     ne= (ne * 10) + (num[i] - 48);
+     v=ne/va; 
+     if(v==0 && s==0) continue; 
+     else if(v>0) s=1;
+      ne=ne % va; 
+     printf("%d",v);
+     }
+     if(s==0) printf("0");
+     printf(" %d\n",ne);
+}
+return 0;
+}

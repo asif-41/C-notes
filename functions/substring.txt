@@ -1,0 +1,22 @@
+#include <stdio.h>
+void prnt(char str[],int strt,int len);
+
+int main()
+{
+int n,t; scanf("%d",&n);
+int i,j,k,p,len=i,r;        char str[n];    scanf("%s",&str);
+
+for(i=1;i<=n;i++)
+    {
+    len=i; p=n-len;
+    for(j=0;j<=p;j++) prnt(str,j,len);
+    }
+return 0;
+}
+
+void prnt(char str[],int strt,int len)
+{
+int i,j,k;
+for(i=0,j=strt;i<len;i++,j++) printf("%c",str[j]);
+printf("\n");
+}

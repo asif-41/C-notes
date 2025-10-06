@@ -1,0 +1,44 @@
+long long int gcd(long long int a, long long int b)
+{
+if (b==0) return a;
+else return gcd(b,a%b);
+}
+
+
+
+int gcd_lcm(int a,int b)
+{ int i,mod,gcd;
+int vara,varb;
+vara=a; varb=b;
+if(a==b)
+ {
+ gcd=a;
+ }
+else
+ {
+ for(i=0;;i++)
+  {
+  if(a>b)
+   {
+   mod= (a % b);
+   if( mod == 0 )
+    {
+    gcd=b; break;
+    } a=b;
+   b=mod;
+   }
+  else if(b>a)
+   {
+   mod= (b % a);
+   if( mod == 0 )
+    {
+    gcd=a; break;
+    } b=a;
+   a=mod;
+   }
+  }
+ }
+int lcm;
+lcm=(vara/gcd) * varb;
+return lcm;
+}

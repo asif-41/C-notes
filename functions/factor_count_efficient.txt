@@ -1,0 +1,5 @@
+long long int i,j,k;
+for(i=1;i<6500005;i++)
+    {
+    for(j=i;j<=6500005;j=j+i) sum_cnt[j]++;
+    }

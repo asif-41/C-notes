@@ -1,0 +1,5 @@
+ara[blah]={};
+declares an array which have blah number element and elements given!
+
+ara[5]=99;
+declares ara[5] of ara[blah] equal to 99!

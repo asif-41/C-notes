@@ -1,0 +1,15 @@
+//a base, b power, M mod
+
+int bigmod(int a,int b,int M)
+{
+int i,j,k;
+if(b==0) return 1;
+else
+    {
+    j=bigmod(a,b/2,M);
+    j=(j % M) * (j % M);
+
+    if(b % 2 == 1) j=j*(a % M);
+    return j % M;
+    }
+}
